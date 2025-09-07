@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emergency Plumber in Leicestershire, Tamworth, Nuneaton, Birmingham & Lichfield | Plumbers Near Me</title>
+  <meta name="description" content="RKM Plumbing & Heating Services Ltd provides 24/7 emergency plumbers in Leicestershire, Burton upon Trent, Tamworth, Nuneaton, Birmingham & Lichfield. Call 07848969229 for leaks, burst pipes, bathrooms, radiators, and more." />
+  <meta name="keywords" content="emergency plumber Leicestershire, plumber Tamworth, plumber Nuneaton, plumbing Birmingham, local plumber Lichfield, plumber near me, 24 hour plumbing Midlands" />
+  <meta name="theme-color" content="#111827" />
+  <meta property="og:title" content="Plumbers Near Me - Emergency Plumbing in the Midlands" />
+  <meta property="og:description" content="24/7 emergency plumbers across Leicestershire, Tamworth, Nuneaton, Birmingham & Lichfield. Book online or call 07848969229." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/logo.png" />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="canonical" href="https://plumbersnearme.it.com/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { brand: { DEFAULT: '#c8a04a', dark: '#a88433' } },
+          boxShadow: { soft: '0 10px 25px -10px rgba(0,0,0,.35)' }
+        }
+      }
+    }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <style>
+    :root { --ring: 0 0 0 3px rgba(200,160,74,.3) }
+    *:focus { outline: none; box-shadow: var(--ring) }
+    html { scroll-behavior: smooth }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 antialiased">
+  <!-- Top bar -->
+  <header class="bg-neutral-900/80 backdrop-blur border-b border-neutral-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3" aria-label="Plumbers Near Me Home">
+        <img src="images/logo.png" alt="Plumbers Near Me Logo" class="h-10 w-auto" />
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm" aria-label="Main navigation">
+        <a href="#services" class="hover:text-brand">Plumbing Services</a>
+        <a href="#areas" class="hover:text-brand">Areas Covered</a>
+        <a href="#reviews" class="hover:text-brand">Customer Reviews</a>
+        <a href="#faq" class="hover:text-brand">FAQs</a>
+        <a href="#contact" class="hover:text-brand">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="tel:+447848969229" class="hidden sm:inline-block bg-brand text-neutral-900 font-semibold px-4 py-2 rounded-xl shadow-soft hover:bg-brand-dark">Call 07848969229</a>
+        <a href="#book" class="md:hidden inline-block border border-brand/70 text-brand font-semibold px-3 py-2 rounded-xl">Book</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Emergency banner -->
+  <div class="bg-brand text-neutral-900 text-center text-sm font-semibold py-2">24/7 Emergency Callouts — Call <a class="underline" href="tel:+447848969229">07848969229</a></div>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative text-center py-12">
+    <img src="images/logo.png" alt="Plumbers Near Me Logo" width="300" class="mx-auto mb-6" />
+    <h1 class="text-4xl sm:text-5xl font-extrabold">Fast, Reliable <span class="text-brand">Plumbing & Heating</span> Services</h1>
+    <p class="mt-4 text-neutral-300 max-w-2xl mx-auto">Serving Leicestershire, Burton upon Trent, Tamworth, Nuneaton, Birmingham & Lichfield. Fully insured, Checkatrade approved and available 24/7 for emergencies.</p>
+    <div class="mt-6 flex flex-wrap justify-center gap-3">
+      <a href="tel:+447848969229" class="bg-brand text-neutral-900 font-semibold px-6 py-3 rounded-2xl shadow-soft hover:bg-brand-dark">Call 07848969229</a>
+      <a href="#book" class="border border-brand/60 text-brand font-semibold px-6 py-3 rounded-2xl hover:bg-brand/10">Book Online</a>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="py-8 bg-neutral-900/60 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 grid sm:grid-cols-3 gap-6 text-center">
+      <div><p class="font-bold">✔ Checkatrade Approved</p></div>
+      <div><p class="font-bold">✔ 24/7 Emergency Callouts</p></div>
+      <div><p class="font-bold">✔ Fully Insured Engineers</p></div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-extrabold">Why Choose Us</h2>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Fast Response</h3><p class="text-sm text-neutral-300 mt-2">Same-day emergency service where possible.</p></div>
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Experienced Plumbers</h3><p class="text-sm text-neutral-300 mt-2">12+ years experience in domestic & light commercial.</p></div>
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Local Coverage</h3><p class="text-sm text-neutral-300 mt-2">Serving Leicestershire and the Midlands region.</p></div>
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Transparent Service</h3><p class="text-sm text-neutral-300 mt-2">Clear communication, tidy work, no hidden extras.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step by Step Process -->
+  <section class="py-16 bg-neutral-950 border-t border-neutral-900">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-extrabold">How It Works</h2>
+      <div class="mt-8 grid sm:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">1. Call Us</h3><p class="text-sm text-neutral-300 mt-2">Speak to our team 24/7.</p></div>
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">2. Book Appointment</h3><p class="text-sm text-neutral-300 mt-2">Schedule online or by phone.</p></div>
+        <div class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">3. Engineer Arrives</h3><p class="text-sm text-neutral-300 mt-2">Friendly, local and reliable plumbers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking embed (Google Calendar) -->
+  <section id="book" class="py-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-extrabold text-center">Book a Plumber Online</h2>
+      <p class="text-neutral-300 text-center mt-2">Use the booking calendar below. If it doesn't load, click the button to open it in a new tab.</p>
+      <div class="mt-6 rounded-xl overflow-hidden border border-neutral-800 bg-neutral-950">
+        <iframe id="gcal-appointments"
+                src="https://calendar.app.google/5nxwHZnigjrWmpLk9"
+                title="Google Appointment Booking"
+                style="width:100%; min-height:760px; border:0;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                sandbox="allow-forms allow-popups allow-scripts allow-same-origin">
+        </iframe>
+      </div>
+      <div class="text-center mt-4">
+        <a id="gcal-fallback" href="https://calendar.app.google/5nxwHZnigjrWmpLk9" target="_blank" rel="noopener" class="inline-block bg-brand text-neutral-900 font-semibold px-6 py-3 rounded-2xl shadow-soft hover:bg-brand-dark">Open Booking in New Tab</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section id="services" class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">Our Plumbing Services</h2>
+      <p class="text-neutral-300 mt-2 max-w-2xl">We provide emergency and planned plumbing & heating (non-gas).</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Emergency leaks & bursts</h3><p class="text-sm text-neutral-300 mt-2">Rapid leak stop, pipe repairs, isolation valves.</p></article>
+        <article class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Heating & radiators</h3><p class="text-sm text-neutral-300 mt-2">Radiators not heating, pumps, controls (non-gas).</p></article>
+        <article class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Bathrooms & kitchens</h3><p class="text-sm text-neutral-300 mt-2">Taps, toilets, showers, sinks, appliances.</p></article>
+        <article class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Cylinders & tanks</h3><p class="text-sm text-neutral-300 mt-2">Hot water cylinders, immersions, ball valves.</p></article>
+        <article class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Outside taps & drainage</h3><p class="text-sm text-neutral-300 mt-2">Waste blockages, traps, gullies, outside supplies.</p></article>
+        <article class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><h3 class="font-bold">Commercial maintenance</h3><p class="text-sm text-neutral-300 mt-2">Offices, shops & landlords — reactive & PPM.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas + Postcode Checker -->
+  <section id="areas" class="py-16 bg-neutral-950 border-t border-neutral-900">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">Areas We Cover</h2>
+      <p class="text-neutral-300 mt-2">Enter your postcode below to check coverage.</p>
+      <ul class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-neutral-300 text-sm">
+        <li class="p-3 rounded-xl bg-neutral-900/60 border border-neutral-800">Leicestershire</li>
+        <li class="p-3 rounded-xl bg-neutral-900/60 border border-neutral-800">Burton upon Trent</li>
+        <li class="p-3 rounded-xl bg-neutral-900/60 border border-neutral-800">Tamworth</li>
+        <li class="p-3 rounded-xl bg-neutral-900/60 border border-neutral-800">Nuneaton</li>
+        <li class="p-3 rounded-xl bg-neutral-900/60 border border-neutral-800">Birmingham</li>
+        <li class="p-3 rounded-xl bg-neutral-900/60 border border-neutral-800">Lichfield</li>
+      </ul>
+      <div class="mt-6 max-w-md">
+        <input id="postcodeInput" type="text" placeholder="Enter postcode" class="w-full px-3 py-2 bg-neutral-800/60 border border-neutral-700 rounded-xl text-sm" />
+        <button onclick="checkPostcode()" class="mt-2 bg-brand text-neutral-900 font-semibold px-4 py-2 rounded-xl">Check Coverage</button>
+        <p id="postcodeResult" class="mt-2 text-sm"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">Customer Reviews</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6 text-sm">
+        <figure class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><blockquote class="text-neutral-300">“Turned up within an hour and fixed a nasty leak. Polite and tidy — would recommend.”</blockquote><figcaption class="mt-3 text-neutral-400">— A. Customer, Leicester</figcaption></figure>
+        <figure class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><blockquote class="text-neutral-300">“Diagnosed the issue quickly and had water back same day.”</blockquote><figcaption class="mt-3 text-neutral-400">— B. Homeowner, Tamworth</figcaption></figure>
+        <figure class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800"><blockquote class="text-neutral-300">“Clear communication and tidy job. Will use again.”</blockquote><figcaption class="mt-3 text-neutral-400">— C. Landlord, Nuneaton</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 bg-neutral-950 border-t border-neutral-900">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">Frequently Asked Questions</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6" x-data="{open:null}">
+        <div class="rounded-2xl bg-neutral-900/60 border border-neutral-800 p-6"><button class="w-full text-left font-semibold" @click="open = open===1 ? null : 1">Do you cover gas work?</button><p x-show="open===1" x-transition.opacity class="mt-2 text-neutral-300 text-sm">No — we do not cover gas appliances or certification.</p></div>
+        <div class="rounded-2xl bg-neutral-900/60 border border-neutral-800 p-6"><button class="w-full text-left font-semibold" @click="open = open===2 ? null : 2">Are you available 24/7?</button><p x-show="open===2" x-transition.opacity class="mt-2 text-neutral-300 text-sm">Yes — subject to engineer availability.</p></div>
+        <div class="rounded-2xl bg-neutral-900/60 border border-neutral-800 p-6"><button class="w-full text-left font-semibold" @click="open = open===3 ? null : 3">How fast can you attend?</button><p x-show="open===3" x-transition.opacity class="mt-2 text-neutral-300 text-sm">We aim for same-day callouts for emergencies.</p></div>
+        <div class="rounded-2xl bg-neutral-900/60 border border-neutral-800 p-6"><button class="w-full text-left font-semibold" @click="open = open===4 ? null : 4">What payments do you accept?</button><p x-show="open===4" x-transition.opacity class="mt-2 text-neutral-300 text-sm">We accept card and bank transfer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl font-extrabold">Contact Us</h2>
+        <ul class="mt-6 space-y-2 text-neutral-300">
+          <li><strong>Phone:</strong> <a class="text-brand underline" href="tel:+447848969229">07848 969229</a></li>
+          <li><strong>Email:</strong> <a class="text-brand underline" href="mailto:plumbersnearme.rkm@outlook.com">plumbersnearme.rkm@outlook.com</a></li>
+        </ul>
+        <p class="text-xs text-neutral-500 mt-4">RKM Plumbing & Heating Services Ltd.</p>
+      </div>
+      <form class="p-6 rounded-2xl bg-neutral-900/60 border border-neutral-800 grid gap-3" x-data="contact()" @submit.prevent="submit">
+        <h3 class="text-xl font-bold">Quick message</h3>
+        <label class="grid gap-1"><span class="text-sm">Name</span><input x-model="form.name" required class="px-3 py-2 bg-neutral-800/60 border border-neutral-700 rounded-xl" placeholder="Jane"/></label>
+        <label class="grid gap-1"><span class="text-sm">Email</span><input x-model="form.email" required type="email" class="px-3 py-2 bg-neutral-800/60 border border-neutral-700 rounded-xl" placeholder="you@example.com"/></label>
+        <label class="grid gap-1"><span class="text-sm">Message</span><textarea x-model="form.msg" required rows="4" class="px-3 py-2 bg-neutral-800/60 border border-neutral-700 rounded-xl" placeholder="How can we help?"></textarea></label>
+        <button type="submit" class="mt-2 bg-brand text-neutral-900 font-semibold px-6 py-3 rounded-2xl hover:bg-brand-dark">Send</button>
+        <p x-show="sent" x-transition.opacity class="text-emerald-400 text-sm">Thanks — message sent. We’ll reply soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="py-8 border-t border-neutral-900">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-neutral-400">© <span id="year"></span> Plumbers Near Me. Powered by RKM Plumbing & Heating Services Ltd.</p>
+      <nav class="text-xs text-neutral-400 flex flex-wrap gap-4">
+        <a href="#home" class="hover:text-brand">Home</a>
+        <a href="#services" class="hover:text-brand">Services</a>
+        <a href="#areas" class="hover:text-brand">Areas</a>
+        <a href="#reviews" class="hover:text-brand">Reviews</a>
+        <a href="#faq" class="hover:text-brand">FAQ</a>
+        <a href="#contact" class="hover:text-brand">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Helpers & logic -->
+  <script>
+    // Footer year
+    document.addEventListener('DOMContentLoaded', ()=>{
+      const y=document.getElementById('year'); if(y) y.textContent = new Date().getFullYear();
+    });
+
+    // Simple postcode coverage checker
+    function checkPostcode(){
+      const el = document.getElementById('postcodeInput');
+      const out = document.getElementById('postcodeResult');
+      if(!el||!out) return;
+      const v = (el.value||'').trim().toUpperCase();
+      if(!v){ out.textContent = 'Please enter a postcode.'; out.className='mt-2 text-sm text-neutral-300'; return; }
+      // Match by outward code prefixes (adjust as needed)
+      const allowed = ['LE','DE14','DE13','B','CV','WS13']; // Leicestershire, Burton (DE13/DE14), Birmingham (B), Coventry/Nuneaton (CV), Lichfield (WS13)
+      const ok = allowed.some(p=> v.startsWith(p));
+      if(ok){ out.textContent = '✅ Yes, we cover your area. You can book online now.'; out.className='mt-2 text-sm text-emerald-400'; }
+      else { out.textContent = '❌ Sorry, we don\'t currently cover that postcode. Please call to check.'; out.className='mt-2 text-sm text-red-400'; }
+    }
+
+    // Contact form -> mailto fallback
+    function contact(){
+      return {
+        sent:false,
+        form:{name:'',email:'',msg:''},
+        submit(){
+          const body = encodeURIComponent(
+            `Name: ${this.form.name}\nEmail: ${this.form.email}\n\n${this.form.msg}`
+          );
+          window.open(`mailto:plumbersnearme.rkm@outlook.com?subject=Website%20enquiry&body=${body}`);
+          this.sent = true;
+        }
+      }
+    }
+  </script>
+</body>
+</html>
